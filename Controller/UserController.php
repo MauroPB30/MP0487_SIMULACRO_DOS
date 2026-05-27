@@ -33,7 +33,7 @@ class UserController
         $servername = "localhost";
         $username = "root";
         $password = "";
-        $dbname = "mp0487_daemgame";
+        $dbname = "daemgame";
 
         try {
             $this->conn = new PDO("mysql:host=$servername;dbname=$dbname", $username, $password);
@@ -258,7 +258,8 @@ class UserController
                 exit();
             }
         } catch (PDOException $e) {
-            echo __LINE__ . var_dump($e);
+            echo __LINE__ . "";
+            var_dump($e);
             $_SESSION['failMessage'] = ['message' => $e->getMessage(), 'context' => 'Fail Creating a New User'];
         }
     }
