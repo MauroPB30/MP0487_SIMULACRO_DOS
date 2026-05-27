@@ -246,7 +246,7 @@ CREATE TABLE `usuario` (
   `Nombre` varchar(20) NOT NULL,
   `Apellido` varchar(20) NOT NULL,
   `Email` varchar(30) DEFAULT NULL,
-  `Contrasenya` varchar(50) NOT NULL,
+  `Password` varchar(50) NOT NULL,
   `Imagen` varchar(50) DEFAULT NULL,
   `Administrador` tinyint(1) DEFAULT 0
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_spanish_ci;
@@ -255,7 +255,7 @@ CREATE TABLE `usuario` (
 -- Volcado de datos para la tabla `usuario`
 --
 
-INSERT INTO `usuario` (`IdUsuario`, `Nombre`, `Apellido`, `Email`, `Contrasenya`, `Imagen`, `Administrador`) VALUES
+INSERT INTO `usuario` (`IdUsuario`, `Nombre`, `Apellido`, `Email`, `Password`, `Imagen`, `Administrador`) VALUES
 (1, 'Juan', 'Pérez', 'juan.perez@email.com', '12345', NULL, 0),
 (2, 'Ana', 'Gómez', 'ana.gomez@email.com', '54321', NULL, 0),
 (3, 'Carlos', 'Martínez', 'carlos.martinez@email.com', '1234wasd', NULL, 0),
